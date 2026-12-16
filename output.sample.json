@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://apify.com/pricing",
+    "checkedAt": "2026-12-15T13:44:21.389010+00:00",
+    "statusCode": 200,
+    "title": "Apify pricing - start small, pay as you grow · Apify",
+    "contentHash": "7a691c5bfb1aafab7ed13e0005a43e59a1a219d839543b31d87ceaf9820effb7",
+    "contentLength": 11660,
+    "finalUrl": "https://apify.com/pricing",
+    "changed": false,
+    "firstCheck": true,
+    "changePercent": 0,
+    "previousCheckedAt": null,
+    "addedLines": [],
+    "removedLines": []
+  },
+  {
+    "url": "https://example.com/",
+    "checkedAt": "2026-12-15T13:44:21.389010+00:00",
+    "statusCode": 200,
+    "title": "Example Domain",
+    "contentHash": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f",
+    "contentLength": 156,
+    "finalUrl": "https://example.com/",
+    "changed": false,
+    "firstCheck": true,
+    "changePercent": 0,
+    "previousCheckedAt": null,
+    "addedLines": [],
+    "removedLines": []
+  }
+]

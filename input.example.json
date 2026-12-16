@@ -1,0 +1,9 @@
+{
+  "urls": [
+    "https://apify.com/pricing",
+    "https://example.com/"
+  ],
+  "selector": "main",
+  "onlyChanged": false,
+  "snapshotStoreName": "my-watchlist"
+}
